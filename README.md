@@ -10,8 +10,6 @@ DOMO explores digital culture through an editorial and minimalist visual identit
 
 The design combines a neutral colour palette (`#f8f7f2`), classic typography and black-and-white imagery that reveals its original colours on hover.
 
-![DOMO original website](https://github.com/user-attachments/assets/5a97e73a-61f5-48c0-915f-ab3146583148)
-
 ### Original Project Information
 
 - **Topic:** Indie video games and digital culture.
