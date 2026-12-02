@@ -1,6 +1,4 @@
 
-/* GENERAL */
-
 * {
     box-sizing: border-box;
     margin: 0;
@@ -17,9 +15,6 @@ body {
 a {
     color: inherit;
 }
-
-
-/* HEADER */
 
 .site-header {
     max-width: 1200px;
@@ -47,9 +42,6 @@ a {
     text-decoration: none;
 }
 
-
-/* MAIN */
-
 main {
     max-width: 1200px;
     margin: 0 auto;
@@ -72,69 +64,72 @@ main {
     text-transform: uppercase;
 }
 
-
-/* CATALOG */
-
-.podcast-catalog {
-    margin-top: 40px;
-}
-
-.podcast-catalog h2,
-.episode-list h2,
-.episode-description h2 {
-    margin-bottom: 24px;
-    font-family: Georgia, serif;
-}
-
-
-/* DETAIL PAGES */
-
-.podcast-detail,
-.episode-detail {
-    padding: 40px 0;
-}
-
-.podcast-header,
-.episode-header {
-    margin-bottom: 48px;
-}
-
-.podcast-header h1,
-.episode-header h1 {
-    margin: 16px 0;
-    font-family: Georgia, serif;
-    font-size: clamp(36px, 6vw, 64px);
-}
-
-.breadcrumbs {
-    display: flex;
-    gap: 10px;
-    font-size: 13px;
-}
-
-
-/* FOOTER */
-
-.site-footer {
-    border-top: 1px solid #1a1a1a;
-    padding: 24px;
-    display: flex;
-    justify-content: space-between;
-    gap: 20px;
-}
-
-    /* --- PODCAST CATALOG --- */
-
 .podcast-catalog {
     margin-top: 50px;
 }
 
-.podcast-catalog h2 {
-    font-family: "Georgia", serif;
-    font-size: 28px;
-    margin-bottom: 35px;
+.catalog-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 65px;
     border-bottom: 1.5px solid #1a1a1a;
     padding-bottom: 15px;
+}
+
+.catalog-header h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin: 0;
+}
+
+.catalog-tools {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.podcast-count {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    white-space: nowrap;
+    color: #006eb3;
+}
+
+.podcast-search {
+    width: 190px;
+    padding: 8px 10px;
+    border: 1px solid #1a1a1a;
+    border-radius: 4px;
+    background-color: transparent;
+    color: #1a1a1a;
+    font-family: inherit;
+    font-size: 13px;
+    transition: border-color 0.2s ease;
+}
+
+.podcast-search:hover {
+    border-color: #006eb3;
+}
+
+.podcast-search:focus {
+    outline: 2px solid #006eb3;
+    outline-offset: 3px;
+    border-color: #006eb3;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
 }
 
 .podcast-grid {
@@ -198,11 +193,72 @@ main {
     outline-offset: 4px;
 }
 
+.podcast-detail,
+.episode-detail {
+    padding: 40px 0;
+}
 
-/* RESPONSIVE */
+.podcast-header,
+.episode-header {
+    margin-bottom: 48px;
+}
+
+.podcast-header h1,
+.episode-header h1 {
+    margin: 16px 0;
+    font-family: Georgia, serif;
+    font-size: clamp(36px, 6vw, 64px);
+}
+
+.episode-list h2,
+.episode-description h2 {
+    margin-bottom: 24px;
+    font-family: Georgia, serif;
+}
+
+.breadcrumbs {
+    display: flex;
+    gap: 10px;
+    font-size: 13px;
+}
+
+.site-footer {
+    border-top: 1px solid #1a1a1a;
+    padding: 24px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.loading-indicator {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 3px;
+    background-color: #006eb3;
+    transform-origin: left;
+    animation: loading-fade 1s ease forwards;
+    z-index: 1000;
+}
+
+@keyframes loading-fade {
+    0% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+
+@media (max-width: 900px) {
+    .podcast-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
 
 @media (max-width: 600px) {
-
     .site-header {
         flex-direction: column;
         align-items: flex-start;
@@ -218,4 +274,22 @@ main {
         flex-direction: column;
     }
 
+    .catalog-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .catalog-tools {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .podcast-search {
+        flex: 1;
+        min-width: 150px;
+    }
+
+    .podcast-grid {
+        grid-template-columns: 1fr;
+    }
 }

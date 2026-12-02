@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
   <head>
@@ -11,6 +12,8 @@
     <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
+    <div class="loading-indicator" aria-hidden="true"></div>
+    
     <header class="site-header">
       <a href="../index.html" class="site-logo">DOMO</a>
 
@@ -33,7 +36,23 @@
       </section>
 
       <section class="podcast-catalog" aria-labelledby="catalog-title">
-        <h2 id="catalog-title">Explore podcasts</h2>
+        <div class="catalog-header">
+          <h2 id="catalog-title">Explore podcasts</h2>
+
+          <div class="catalog-tools">
+            <span class="podcast-count">12 PODCASTS</span>
+
+            <label for="podcast-search" class="visually-hidden">
+              Filter podcasts
+            </label>
+            <input
+              type="search"
+              id="podcast-search"
+              class="podcast-search"
+              placeholder="Filter podcasts..."
+            />
+          </div>
+        </div>
 
         <div class="podcast-grid">
           <article class="podcast-card">
