@@ -2,7 +2,7 @@
 
 This repository contains **DOMO**, a minimalist digital magazine exploring the boundaries between virtual and physical life. Originally developed as a Content Syndication Project for the Markup Languages course, the website focuses on indie video game culture and includes a functional RSS news feed.
 
-The project has since been extended with **SOUNDTRACKS**, a new section dedicated to podcasts and audio culture, developed as part of the Web Interface Design (DIW) course.
+The project has since been extended with **SOUNDTRACKS**, a new section dedicated to podcasts and audio culture.
 
 ## Project Datasheet
 
