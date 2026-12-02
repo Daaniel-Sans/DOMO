@@ -1,0 +1,146 @@
+
+/* GENERAL */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f8f7f2;
+    color: #1a1a1a;
+    font-family: Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+}
+
+a {
+    color: inherit;
+}
+
+
+/* HEADER */
+
+.site-header {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.site-logo {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.main-navigation ul {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+}
+
+.main-navigation a {
+    text-decoration: none;
+}
+
+
+/* MAIN */
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 24px;
+}
+
+.page-intro {
+    padding: 60px 0;
+}
+
+.page-intro h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(48px, 10vw, 100px);
+}
+
+.eyebrow {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+
+/* CATALOG */
+
+.podcast-catalog {
+    margin-top: 40px;
+}
+
+.podcast-catalog h2,
+.episode-list h2,
+.episode-description h2 {
+    margin-bottom: 24px;
+    font-family: Georgia, serif;
+}
+
+
+/* DETAIL PAGES */
+
+.podcast-detail,
+.episode-detail {
+    padding: 40px 0;
+}
+
+.podcast-header,
+.episode-header {
+    margin-bottom: 48px;
+}
+
+.podcast-header h1,
+.episode-header h1 {
+    margin: 16px 0;
+    font-family: Georgia, serif;
+    font-size: clamp(36px, 6vw, 64px);
+}
+
+.breadcrumbs {
+    display: flex;
+    gap: 10px;
+    font-size: 13px;
+}
+
+
+/* FOOTER */
+
+.site-footer {
+    border-top: 1px solid #1a1a1a;
+    padding: 24px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .site-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .main-navigation ul {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .site-footer {
+        flex-direction: column;
+    }
+
+}
