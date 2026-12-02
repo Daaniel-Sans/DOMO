@@ -380,6 +380,84 @@ main {
 }
 
 
+.episode-content {
+    min-width: 0;
+}
+
+.episode-header {
+    margin-bottom: 40px;
+}
+
+.episode-header h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(36px, 5vw, 58px);
+    line-height: 1.1;
+    margin: 16px 0;
+}
+
+.episode-meta {
+    font-size: 13px;
+    color: #666;
+}
+
+.episode-player {
+    padding: 24px 0;
+    margin-bottom: 32px;
+    border-top: 1px solid #1a1a1a;
+    border-bottom: 1px solid #1a1a1a;
+}
+
+.episode-player audio {
+    display: block;
+    width: 100%;
+    margin-top: 16px;
+}
+
+.episode-description h2 {
+    font-family: Georgia, serif;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.episode-description p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.episode-description a,
+.podcast-sidebar h2 a,
+.podcast-author a {
+    text-decoration: none;
+}
+
+.episode-description a {
+    color: #006eb3;
+    font-weight: bold;
+}
+
+.episode-description a:hover {
+    text-decoration: underline;
+}
+
+.episode-description a:focus-visible,
+.podcast-sidebar a:focus-visible {
+    outline: 2px solid #006eb3;
+    outline-offset: 4px;
+}
+
+.podcast-sidebar h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    line-height: 1.1;
+    margin-bottom: 12px;
+}
+
+.podcast-author a {
+    color: inherit;
+}
+
+
 @media (max-width: 900px) {
     .podcast-grid {
         grid-template-columns: repeat(2, 1fr);
