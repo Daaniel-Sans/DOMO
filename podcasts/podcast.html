@@ -1,14 +1,19 @@
 
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Information and episodes of the selected podcast.">
-    <title>Podcast — SOUNDTRACKS</title>
-    <link rel="stylesheet" href="css/styles.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+        name="description"
+        content="Explore episodes of Beyond the Pixel, a podcast about indie games and digital culture."
+    />
+    <title>Beyond the Pixel — SOUNDTRACKS</title>
+    <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
+
+    <div class="loading-indicator" aria-hidden="true"></div>
 
     <header class="site-header">
         <a href="../index.html" class="site-logo">DOMO</a>
@@ -25,23 +30,100 @@
         <nav class="breadcrumbs" aria-label="Breadcrumb">
             <a href="index.html">SOUNDTRACKS</a>
             <span aria-hidden="true">/</span>
-            <span aria-current="page">Podcast</span>
+            <span aria-current="page">BEYOND THE PIXEL</span>
         </nav>
 
-        <article class="podcast-detail">
+        <div class="podcast-layout">
 
-            <header class="podcast-header">
-                <p class="eyebrow">PODCAST / CULTURE</p>
-                <h1>Podcast Title</h1>
-                <p>General description of the podcast.</p>
-            </header>
+            <aside class="podcast-sidebar">
+                <img
+                    src="../stardew.jpg"
+                    alt="Beyond the Pixel podcast cover"
+                    class="podcast-cover"
+                />
+
+                <h1>BEYOND THE PIXEL</h1>
+
+                <p class="podcast-author">By Alex Morgan</p>
+
+                <p class="podcast-description">
+                    A podcast exploring the creative minds, hidden stories
+                    and experimental worlds behind indie video games.
+                    From pixel art to game development, we look beyond
+                    the screen to discover what makes independent games
+                    unique.
+                </p>
+            </aside>
 
             <section class="episode-list" aria-labelledby="episodes-title">
                 <h2 id="episodes-title">Episodes</h2>
 
+                <p class="episode-count">Episodes: 10</p>
+
+                <table class="episode-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Title</th>
+                            <th scope="col">Date</th>
+                            <th scope="col">Duration</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><a href="episode.html">The Art of Making Small Worlds</a></td>
+                            <td>02/12/2026</td>
+                            <td>32:45</td>
+                        </tr>
+                        <tr>
+                            <td><a href="episode.html">Pixel Art: More Than Nostalgia</a></td>
+                            <td>25/11/2026</td>
+                            <td>28:16</td>
+                        </tr>
+                        <tr>
+                            <td><a href="episode.html">The Sound of Indie Games</a></td>
+                            <td>18/11/2026</td>
+                            <td>41:08</td>
+                        </tr>
+                        <tr>
+                            <td><a href="episode.html">Building Worlds Alone</a></td>
+                            <td>11/11/2026</td>
+                            <td>35:52</td>
+                        </tr>
+                        <tr>
+                            <td><a href="episode.html">When Games Break the Rules</a></td>
+                            <td>04/11/2026</td>
+                            <td>30:19</td>
+                        </tr>
+                        <tr>
+                            <td><a href="episode.html">The Rise of Cozy Games</a></td>
+                            <td>28/10/2026</td>
+                            <td>26:37</td>
+                        </tr>
+                        <tr>
+                            <td><a href="episode.html">Inside the Game Jam</a></td>
+                            <td>21/10/2026</td>
+                            <td>38:24</td>
+                        </tr>
+                        <tr>
+                            <td><a href="episode.html">Digital Nostalgia</a></td>
+                            <td>14/10/2026</td>
+                            <td>29:43</td>
+                        </tr>
+                        <tr>
+                            <td><a href="episode.html">Games as Personal Stories</a></td>
+                            <td>07/10/2026</td>
+                            <td>34:11</td>
+                        </tr>
+                        <tr>
+                            <td><a href="episode.html">Why We Still Love Indie Games</a></td>
+                            <td>30/09/2026</td>
+                            <td>31:56</td>
+                        </tr>
+                    </tbody>
+                </table>
             </section>
 
-        </article>
+        </div>
     </main>
 
     <footer class="site-footer">
