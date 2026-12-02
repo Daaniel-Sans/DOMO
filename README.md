@@ -107,7 +107,3 @@ The SOUNDTRACKS extension was developed in a separate feature branch and later m
 
 **SOUNDTRACKS extension**
 - Daniel Pavón Téllez
-
----
-
-*DOMO MAGAZINE © 2026 — TOKYO / SEVILLE*
